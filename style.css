@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+}
+
+.container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  width: 400px;
+  max-width: 90%;
+}
+
+h1 {
+  text-align: center;
+  color: #444;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#todo_input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+}
+
+#todo_input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+#add-btn {
+  background-color: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+#add-btn:hover {
+  background-color: #5a6ee1;
+  transform: scale(1.05);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8f8ff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: transform 0.1s ease-in, box-shadow 0.1s ease-in;
+}
+
+li:hover {
+  transform: scale(1.02);
+  box-shadow: 0 3px 8px rgba(102, 126, 234, 0.15);
+}
+
+li span {
+  flex-grow: 1;
+  margin-left: 10px;
+  font-size: 16px;
+  word-break: break-word;
+  transition: opacity 0.2s;
+}
+
+li span[style*="line-through"] {
+  opacity: 0.6;
+  color: #888;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+li button {
+  background: transparent;
+  color: #ff4d6d;
+  border: 1.5px solid #ff4d6d;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+li button:hover {
+  background: #ff4d6d;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 2px 6px rgba(255, 77, 109, 0.3);
+}
+
+#todo_list {
+  max-height: 350px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #667eea #f8f8ff;
+}
+
+#todo_list::-webkit-scrollbar {
+  width: 6px;
+}
+
+#todo_list::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 10px;
+}
